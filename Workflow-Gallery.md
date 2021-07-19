@@ -1,4 +1,5 @@
-### API Overview -- CSV pool
+### Data Querying and Data Engineering 
+#### CSV pool API
   1. **Create stuty csv pool**: loop through all source files listed in source dictionary, create a csv pool folder containing multiple csv files, one per each subject. 
       * *Main function --  FAIRStream.querier.create_csv_pool()*
   2. **Sampling subset subject cohort**: for studies involving large subject population, subset subject cohort by a certain sample size or fraction, use bootstrapping without replacement, read sampled subject csvs by file name. 
