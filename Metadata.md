@@ -8,11 +8,6 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
 ![Data Structure](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/data_io.png)
 
 
-#### MVTS TFDS
-
-#### MVTS DF
-
-
 #### Episode 
 
 #### Dictionaries
