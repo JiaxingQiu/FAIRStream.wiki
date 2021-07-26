@@ -1,4 +1,7 @@
 ### FAIRStream API -- CSV Pool
+
+![alt text](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/csv_api.png)
+
 * **Querier**
   * Create study csv pool: loop through all source files listed in source dictionary, create a csv pool folder containing multiple csv files, one per each subject. [1]
       * *Main function --  FAIRStream.querier.create_csv_pool()*
@@ -13,4 +16,4 @@
   * Convert DataFrames to TFDS: convert dataframes of any size to a 3D Multi-Variate Time Series TensorFlow Dataset. [5]
       * *Main function -- FAIRStream.engineer.make_mvts_tfds_from_df()*
 
-![alt text](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/csv_api.png)
+
