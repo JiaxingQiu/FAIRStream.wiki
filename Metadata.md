@@ -1,4 +1,4 @@
-The major data structures in FAIRStream automated data querying and engineering pipeline are:
+To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following metadata structures:
 * Definition of an episode for a multivariable time-series source data
 * Dictionaries
     * csv_source_dict -- the dictionary drives CSV Pool Querying API
