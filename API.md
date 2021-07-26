@@ -1,5 +1,7 @@
 ### FAIRStream API -- CSV Pool
 
+Overview:
+
 ![alt text](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/csv_api.png)
 
 * **Querier**
