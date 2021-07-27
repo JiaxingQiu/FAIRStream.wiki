@@ -1,7 +1,9 @@
 ## Data
 ### Raw source data
-* Table format data
+* Tabulated data 
+    * Tabulated data will be split into pieces of CSVs, *one CSV per subject per source per file*, be read in as pandas DataFrame objects, and be concatenated into one sub-cohort DataFrame to process.
 * SQL database
+    * FAIRStream support conditional querying a database by `sql_source_dict.json` dictionary structure. 
 
 ### Processed modeling data
 * MVTS TFDS
