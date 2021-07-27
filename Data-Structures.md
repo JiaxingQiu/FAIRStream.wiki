@@ -1,9 +1,9 @@
 ## Data
 ### Raw source data
 * Tabulated data 
-    * Tabulated data will be split into pieces of CSVs, *one CSV per subject per source per file*, be read in as pandas DataFrame objects, and be concatenated into one sub-cohort DataFrame to process.
+    * Tabulated data will be split into pieces of `CSV`s, *one `CSV` per subject per source per file*, be read in as pandas DataFrame objects, and be concatenated into one sub-cohort DataFrame to process.
 * SQL database
-    * FAIRStream support conditional querying a database by `sql_source_dict.json` dictionary structure. 
+    * FAIRStream supports conditional querying a database by `sql_source_dict.json` dictionary structure. 
 
 ### Processed modeling data
 * MVTS TFDS
@@ -56,12 +56,12 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
 
 
 * **Variable dictionary**
-    * **"__uid", "__time", "__anchor"**
-        * "src_names": list of column names of a same variable from one or multiple source files
-        * "label": readable label for a variable 
-        * "unique_per_sbj": whether or not a variable value should be unique per study subject
-        * "unit": the unit of a variable if any
-        * "factor" / "numeric" of "__anchor": variable type of "__anchor", "__anchor" must be a prespecified variable with time index associated. 
+    * **`"__uid", "__time", "__anchor"`**
+        * `"src_names"`: list of column names of a same variable from one or multiple source files
+        * `"label"`: readable label for a variable 
+        * `"unique_per_sbj"`: whether or not a variable value should be unique per study subject
+        * `"unit"`: the unit of a variable if any
+        * `"factor" / "numeric"`: variable type of "__anchor", "__anchor" must be a prespecified variable with time index associated. 
 
                 "__uid": {
                     "src_names": ["id", "subjectnbr", "ID"],
@@ -86,8 +86,20 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
                         }
                     }
                 },
+
+    * **`"unique_variable_name"`**
+        * `"input" / "output"`: indicators if this is an input variable or output variable
+        * `"src_names"`: list of column names of the same variable from one or multiple source files
+        * `"label"`: a readable label for a variable 
+        * `"unique_per_sbj"`: whether or not a variable value should be a unique per study subject
+        * `"unit"`: the unit of a variable if any
+        * `"factor" / "numeric"`: variable type, for simplicity, an variable can only be either numeric or factor.
+        * `"cutoff"`: outlier boundaries specified by study field professionals 
+        * `"impute_per_sbj"`: within-subject-imputation, choose how long a numeric variable value at a certain time index should be carried forward or backward. (i.e. a patient's lab results normally would not change drastically within a few hours)
+        * `"levels"`: selected levels of a factor variable (levels not listed will be excluded), unified level names and a corresponding list of raw source names 
+
                 "log_BI": {
-                    "output": True,  # set output to True if this variable is an output
+                    "output": True,  # set the output to True if this variable is an output
                     "src_names": ["log_burden_index"],
                     "label": "log of episode burden index",
                     "unique_per_sbj": False,
@@ -125,7 +137,7 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
                     }
                 },
                 "HRMean": {
-                    "input": True,
+                    "input": False,
                     "src_names": ["HRMean", "HeartRate"],
                     "label": "patient houly mean heart rate",
                     "unique_per_sbj": False,
@@ -140,6 +152,18 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
                         "impute_per_sbj": {
                             "forward": 1,
                             "backward": 0
+                        }
+                    }
+                },
+                "gender": {
+                    "input": False,
+                    "src_names": ["sex","Sex","Gender","GENDER"],
+                    "label": "subject gender",
+                    "unique_per_sbj": True,
+                    "factor": {
+                        "levels": {
+                            "Male": ["male", "Male", "0","m"],
+                            "Female": ["female", "Female", "1","f"]
                         }
                     }
                 }
