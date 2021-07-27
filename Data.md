@@ -1,3 +1,7 @@
+### Raw Data
+* Table format data
+* SQL database
+
 ### Processed Data
 * MVTS TFDS
 * MVTS DF
