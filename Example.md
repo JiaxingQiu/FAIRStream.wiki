@@ -3,8 +3,8 @@
 #### Case 1 -- forecast numeric output by 1 step
 
 * Example -- predict next hour's periodic breathing burden index on preterm NICU patients, using vital signs hourly statistics
-    * Input: hourly mean, std, skewness, kurtosis of Heart Rate and SPO2 percentage
-    * Output: Periodic Breathing Burden Index derived from hourly duration of Periodic Breathing events on NICU preterm patients
+    * Input: 24 hours of hourly mean, std, skewness, kurtosis of Heart Rate, SPO2 percentage
+    * Output: next hour's Periodic Breathing Burden Index derived from hourly duration of Periodic Breathing events on NICU preterm patients
 
 
 #### Case 2 -- forecast numeric output by >1 steps
