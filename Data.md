@@ -1,12 +1,14 @@
-#### Input
+### Input Data
 *
 
-#### Output
+### Output Data
 * MVTS TFDS
 * MVTS DF
 
 ![Output Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/output.png)
 
+
+### MetaData
 
 To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following metadata structures:
 * Definition of an episode for a multivariable time-series source data
