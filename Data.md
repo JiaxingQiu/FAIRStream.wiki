@@ -1,7 +1,4 @@
-### Input Data
-*
-
-### Output Data
+### Processed Data
 * MVTS TFDS
 * MVTS DF
 
