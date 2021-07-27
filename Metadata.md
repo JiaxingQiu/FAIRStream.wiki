@@ -5,10 +5,8 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
     * sql_source_dict -- the dictionary drives SQL DB Querying API
     * variable_dict -- the dictionary drives Data Engineering API
 
-
-
 #### Episode 
-
+![episode](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/episode.png)
 #### Dictionaries
 
 * CSV source file dictionary
