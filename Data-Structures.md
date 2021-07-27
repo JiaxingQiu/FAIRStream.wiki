@@ -1,4 +1,3 @@
-## Data
 ### Raw source data
 * Tabulated data 
     * Tabulated data will be split into pieces of `CSV`s, *one `CSV` per subject per source per file*, be read in as pandas DataFrame objects, and be concatenated into one sub-cohort DataFrame to process.
@@ -14,7 +13,7 @@
 ![Processed Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/processed_data.png)
 
 
-## Metadata
+### Metadata
 
 To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following structural metadata:
 * Definition of an episode for a multivariable time-series source data
@@ -23,36 +22,43 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
     * sql_source_dict -- the dictionary drives SQL DB Querying API
     * variable_dict -- the dictionary drives Data Engineering API
 
-### Episode 
+#### Episode 
 ![episode](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/episode.png)
 
-### Dictionaries
-* **CSV source file dictionary**
+#### Dictionaries
+Dictionaries are key driving roles in data querying and engineering processing, written in JSON format and will be stored as `.json` files in a subfolder `\metadata` under your working directory.
 
-        "source_1": {
-            "csv_file_1": {
-                "include": True,
-                "path": "cohort_1 csv_file_1 full path here",
-                "info": "a short description of cohort_1 csv_file_1"``
-            },
-            "file_2": {
-                "include": True,
-                "path": "cohort_1 csv_file_2 full path here",
-                "info": "a short description of cohort_1 csv_file_2"
-            }
-        },
-        "source_2": { 
-            "csv_file_1": {
-                "include": True,
-                "path": "cohort_2 csv_file_1 full path here",
-                "info": "a short description of cohort_1 csv_file_1"
-            },
-            "file_2": {
-                "include": False,
-                "path": "cohort_2 csv_file_2 full path here",
-                "info": "a short description of cohort_1 csv_file_2"
-            }
-        }
+* **CSV source file dictionary**
+    * `"source_N"`: source key to specify a study cohort, if multiple centers (i.e. patient population) are involved in a study.
+    * `"file_N"`: file name key to specify a file source from the same cohort, (i.e. vital signs and lab results of one patient cohort might be stored in separate CSV files)
+    * `"include"`: indicator of whether a file should be included and read into the final model data
+    * `"path"`: the full file path
+    * `"info"`: a short description of source file contents
+
+                "source_1": {
+                    "file_1": {
+                        "include": True,
+                        "path": "cohort_1 csv_file_1 full path here",
+                        "info": "a short description of cohort_1 csv_file_1"``
+                    },
+                    "file_2": {
+                        "include": True,
+                        "path": "cohort_1 csv_file_2 full path here",
+                        "info": "a short description of cohort_1 csv_file_2"
+                    }
+                },
+                "source_2": { 
+                    "file_1": {
+                        "include": True,
+                        "path": "cohort_2 csv_file_1 full path here",
+                        "info": "a short description of cohort_1 csv_file_1"
+                    },
+                    "file_2": {
+                        "include": False,
+                        "path": "cohort_2 csv_file_2 full path here",
+                        "info": "a short description of cohort_1 csv_file_2"
+                    }
+                }
 
 
 
@@ -131,7 +137,6 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
                         }
                     }
                 },
-
                 "age": {
                     "input": True,  # set input to True if this variable is an input
                     "src_names": ["Age"],
@@ -165,7 +170,7 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
                             "value_max": 140,
                         },
                         "impute_per_sbj": {
-                            "forward": 1,
+                            "forward": 4,
                             "backward": 0
                         }
                     }
