@@ -7,7 +7,9 @@
 
 ### Processed modeling data
 * MVTS TFDS
+    * Multi-Variable Time Series TensorFlow Dataset object. Support TensorFlow Deep Learning APIs.
 * MVTS DF
+    * Multi-Variable Time Series DataFrame object. Support any machine learning API and language by saving and exporting.
 
 ![Processed Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/processed_data.png)
 
