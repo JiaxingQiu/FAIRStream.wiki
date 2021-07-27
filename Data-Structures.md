@@ -5,10 +5,8 @@
     * FAIRStream supports conditional querying a database by `sql_source_dict.json` dictionary structure. 
 
 ### Processed model data
-* MVTS TFDS
-    * Multi-Variable Time Series TensorFlow Dataset object. Support TensorFlow Deep Learning APIs.
-* MVTS DF
-    * Multi-Variable Time Series DataFrame object. Support any machine learning API and language by saving and exporting.
+* MVTS TFDS -- Multi-Variable Time Series TensorFlow Dataset object. Support TensorFlow Deep Learning APIs.
+* MVTS DF -- Multi-Variable Time Series DataFrame object. Support any machine learning API and language by saving and exporting.
 
 ![Processed Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/processed_data.png)
 
@@ -23,6 +21,14 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
     * variable_dict -- the dictionary drives Data Engineering API
 
 #### Episode 
+To make an **MVTS** model dataset, users must define an episode/time window in the FAIRStream pipeline. For each episode --
+* `time_unit`: string of unit of intergar time index (i.e. `time_unit='hour' / time_unit='day' / time_unit='minutes'`)
+* `time_resolution`: resolution of a time bin if user want to aggregate the raw time unit scale (i.e. `time_unit='minute', time_resolution=15` means aggregate variables from every minute to every 15 minutes)
+* `input_time_len`: time units (in raw scale) length of input variables, "using how long of inputs to predict the outputs"
+* `output_time_len`: time units (in raw scale) length of output variables, "predicting how long of the outputs into the future"
+* `time_lag`: time units (in raw scale) lag between the last observation of inputs and the first observation of outputs
+* `anchor_gap`: minimum time gap (in raw scale) between 2 episodes
+
 ![episode](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/episode.png)
 
 #### Dictionaries
