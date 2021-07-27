@@ -100,13 +100,13 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
         * `"impute_per_sbj"`: within-subject-imputation, choose how long a numeric variable value at a certain time index should be carried forward or backward. (i.e. a patient's lab results normally would not change drastically within a few hours)
         * `"levels"`: selected levels of a factor variable (levels not listed will be excluded), unified level names and a corresponding list of raw source names 
 
-                "log_BI": {
-                    "output": True,  # set the output to True if this variable is an output
-                    "src_names": ["log_burden_index"],
-                    "label": "log of episode burden index",
+                "numeric_output_varname": {
+                    "output": False,  # set the output to True if this variable is an output
+                    "src_names": ["burden_index", "Burden Index"],
+                    "label": "log of respiratory event burden index",
                     "unique_per_sbj": False,
                     "numeric": {
-                        "unit": "log(percentage of daily episode duration +0.0001)",
+                        "unit": None,
                         "cutoff": {
                             "quantile_min": 0.0005,
                             "quantile_max": 0.9995,
@@ -119,6 +119,19 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
                         }
                     }
                 },
+                "factor_output_varname": {
+                    "output": True, 
+                    "src_names": ["primary_outcome","Primary_Outcome", "True_positive', "True Positve"],
+                    "label": "blood culture test result for sepsis or bloodstream infection",
+                    "unique_per_sbj": False,
+                    "factor": { 
+                        "levels": {
+                            "pos": ["Positive", "1", "positive"],
+                            "neg": ["Negative", "0", "negative"]
+                        }
+                    }
+                },
+
                 "age": {
                     "input": True,  # set input to True if this variable is an input
                     "src_names": ["Age"],
