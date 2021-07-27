@@ -4,7 +4,7 @@
 * SQL database
     * FAIRStream supports conditional querying a database by `sql_source_dict.json` dictionary structure. 
 
-### Processed modeling data
+### Processed model data
 * MVTS TFDS
     * Multi-Variable Time Series TensorFlow Dataset object. Support TensorFlow Deep Learning APIs.
 * MVTS DF
