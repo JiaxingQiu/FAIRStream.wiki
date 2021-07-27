@@ -1,7 +1,9 @@
+### FAIRStream Deep Learning Examples
+
 #### Case 1 -- forecast numeric output by 1 step
 
 * Example -- predict next hour's periodic breathing burden index on preterm NICU patients, using vital signs hourly statistics
-    * Input variables: hourly mean, std, skewness, kurtosis of Heart Rate
+    * Input: hourly mean, std, skewness, kurtosis of Heart Rate and SPO2 percentage
     * Output: Periodic Breathing Burden Index derived from hourly duration of Periodic Breathing events on NICU preterm patients
 
 
