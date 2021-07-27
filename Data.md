@@ -1,16 +1,16 @@
-### Data
-#### Raw source data
+## Data
+### Raw source data
 * Table format data
 * SQL database
 
-#### Processed modeling data
+### Processed modeling data
 * MVTS TFDS
 * MVTS DF
 
 ![Processed Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/processed_data.png)
 
 
-### Metadata
+## Metadata
 
 To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following structural metadata:
 * Definition of an episode for a multivariable time-series source data
@@ -19,10 +19,10 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
     * sql_source_dict -- the dictionary drives SQL DB Querying API
     * variable_dict -- the dictionary drives Data Engineering API
 
-#### Episode 
+### Episode 
 ![episode](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/episode.png)
-#### Dictionaries
 
+### Dictionaries
 * **CSV source file dictionary**
 
         "source_1": {
