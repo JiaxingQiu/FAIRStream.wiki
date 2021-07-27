@@ -1,11 +1,13 @@
-#### Forecast 1 step of 1 numeric variable
-* Predict next hour's periodic breathing burden index on preterm NICU patients, using vital signs hourly statistics
+#### Case 1 -- forecast numeric output by 1 step
 
-#### Forecast >1 steps of 1 numeric variable
+* Example -- predict next hour's periodic breathing burden index on preterm NICU patients, using vital signs hourly statistics
+    * Input variables: hourly mean, std, skewness, kurtosis of Heart Rate
+    * Output: Periodic Breathing Burden Index derived from hourly duration of Periodic Breathing events on NICU preterm patients
+
+
+#### Case 2 -- forecast numeric output by >1 steps
 * Predict next 3 hours' periodic breathing burden index on preterm NICU patients, using vital signs hourly statistics
 
-#### Forecast 1 step of 1 categorical variable
+#### Case 3 -- forecast categorical output (>=2 levels) by 1 step
 * Predict unfavorable respiratory outcomes on preterm NICU patients, using hourly monitoring data
 * ICU Bloodstream Infection(BSI) events prediction
-#### Forecast >1 steps of >1 numeric / categorical variables
-* ...
