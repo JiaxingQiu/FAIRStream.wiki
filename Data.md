@@ -6,7 +6,7 @@
 * MVTS TFDS
 * MVTS DF
 
-![Output Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/output.png)
+![Processed Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/processed_data.png)
 
 
 ### Metadata
