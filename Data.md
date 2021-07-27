@@ -1,8 +1,9 @@
-### Raw Data
+### Data
+#### Raw source data
 * Table format data
 * SQL database
 
-### Processed Data
+#### Processed modeling data
 * MVTS TFDS
 * MVTS DF
 
@@ -18,13 +19,11 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
     * sql_source_dict -- the dictionary drives SQL DB Querying API
     * variable_dict -- the dictionary drives Data Engineering API
 
-
-
 #### Episode 
 ![episode](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/episode.png)
 #### Dictionaries
 
-* CSV source file dictionary
+* **CSV source file dictionary**
 
         "source_1": {
             "csv_file_1": {
@@ -54,8 +53,8 @@ To incorporate the FAIRness principle, FAIRStream automated data querying and en
 
 
 
-* Variable dictionary
-    * Required keys / variables: "__uid", "__time", "__anchor".
+* **Variable dictionary**
+    * **"__uid", "__time", "__anchor"**
         * "src_names": list of column names of a same variable from one or multiple source files
         * "label": readable label for a variable 
         * "unique_per_sbj": whether or not a variable value should be unique per study subject
