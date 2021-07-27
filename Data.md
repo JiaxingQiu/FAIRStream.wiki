@@ -8,9 +8,9 @@
 ![Output Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/output.png)
 
 
-### MetaData
+### Metadata
 
-To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following metadata structures:
+To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following structural metadata:
 * Definition of an episode for a multivariable time-series source data
 * Dictionaries
     * csv_source_dict -- the dictionary drives CSV Pool Querying API
