@@ -1,9 +1,21 @@
+#### Input
+*
+
+#### Output
+* MVTS TFDS
+* MVTS DF
+
+![Output Data](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/output.png)
+
+
 To incorporate the FAIRness principle, FAIRStream automated data querying and engineering are driven by the following metadata structures:
 * Definition of an episode for a multivariable time-series source data
 * Dictionaries
     * csv_source_dict -- the dictionary drives CSV Pool Querying API
     * sql_source_dict -- the dictionary drives SQL DB Querying API
     * variable_dict -- the dictionary drives Data Engineering API
+
+
 
 #### Episode 
 ![episode](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/episode.png)
