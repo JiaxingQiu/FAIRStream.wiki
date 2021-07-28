@@ -1,11 +1,22 @@
-### FAIRStream Deep Learning Examples
+## Case 1
 
-#### Case 1 -- forecast numeric output 1 time step in the future
-* Linear Regression
+In this case study, we deal with **hourly prediction**. We will use 3 types of deep learning models to forecast next hour's periodic breathing burden index of preterm NICU patients, using vital signs hourly statistics </br>
 
-* CNN
+Input
 
-* RNN
+> * hourly mean, std, skewness, kurtosis of Heart Rate
+> * hourly mean, std, skewness, kurtosis of SPO2 percentage
+
+Output 
+> * 1 hour Periodic Breathing Burden Index in the future
+
+Regression strategy
+> * 10 fold bootstrapping study subjects for model validation 
+> * train, test datasets split by subject
+> * anchor_gap = 5(minimum length of an episode set to be 5 hours for computational efficiency)
+
+[Notebook for code and result](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case1.ipynb)
+
 
 #### Case 2 -- forecast numeric output >1  time steps in the future
 
