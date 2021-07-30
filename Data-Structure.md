@@ -94,9 +94,9 @@ Dictionaries are key driving roles in data querying and engineering processing, 
                     "unique_per_sbj": False,
                     "factor": {
                         "levels": {
-                            "1": ["1", "1.0"],
-                            "2": ["2", "2.0"],
-                            "3": ["3", "3.0"]
+                            "__1": ["1", "1.0"],
+                            "__2": ["2", "2.0"],
+                            "__3": ["3", "3.0"]
                         }
                     }
                 },
