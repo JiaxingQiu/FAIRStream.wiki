@@ -1,6 +1,8 @@
 ## Case 1 -- forecast numeric output 1 time step in the future
 
-In this case study, we deal with **hourly prediction**. We will use 3 types of deep learning models to forecast next hour's periodic breathing burden index of preterm NICU patients, using vital signs hourly statistics </br>
+[Notebook for code and result](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case1.ipynb)
+
+In this case study, we deal with **hourly prediction**. We will use 3 types of deep learning models to forecast next hour's periodic breathing burden index of preterm NICU patients, using vital signs hourly statistics
 
 Input
 
@@ -15,13 +17,14 @@ Regression strategy
 > * train, test datasets split by subject
 > * anchor_gap = 5(minimum length of an episode set to be 5 hours for computational efficiency)
 
-[Notebook for code and result](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case1.ipynb)
 
 
 ## Case 2 -- forecast numeric output >1 time steps in the future
 
 
 ## Case 3 -- forecast categorical output (>=2 levels)
+
+[Notebook for code and result](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case3.ipynb)
 
 In this case study, we deal with **hourly prediction**. We will use 3 types of deep learning models to forecast next hour's periodic breathing burden index of preterm NICU patients, using vital signs hourly statistics 
 
