@@ -44,7 +44,7 @@ Classification strategy
 
 ## Case 4
 
-[Forecast categorical output (>= 2 levels)](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case3.ipynb)
+[Forecast categorical output (>= 2 levels)](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case4.ipynb)
 
 In this case study, we deal with **every 15 minutes prediction**. We will use 3 types of deep learning models to forecast an ICU adult patient's blood culture test results.
 Input
