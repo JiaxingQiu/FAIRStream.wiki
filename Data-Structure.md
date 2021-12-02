@@ -41,65 +41,66 @@ Dictionaries are key driving roles in data querying and engineering processing, 
     * `"path"`: the full file path
     * `"info"`: a short description of source file contents
 
-                "source_1": {
-                    "file_1": {
-                        "include": True,
-                        "path": "cohort_1 csv_file_1 full path here",
-                        "info": "a short description of cohort_1 csv_file_1"``
+                   "source_1": {
+                        "csv_file_1": {
+                            "include": true,
+                            "path": "cohort_1 csv_file_1 full path here",
+                            "info": "a short description of cohort_1 csv_file_1"
+                        },
+                        "file_2": {
+                            "include": true,
+                            "path": "cohort_1 csv_file_2 full path here",
+                            "info": "a short description of cohort_1 csv_file_2"
+                        }
                     },
-                    "file_2": {
-                        "include": True,
-                        "path": "cohort_1 csv_file_2 full path here",
-                        "info": "a short description of cohort_1 csv_file_2"
+                    "source_2": {
+                        "csv_file_1": {
+                            "include": true,
+                            "path": "cohort_2 csv_file_1 full path here",
+                            "info": "a short description of cohort_1 csv_file_1"
+                        },
+                        "file_2": {
+                            "include": false,
+                            "path": "cohort_2 csv_file_2 full path here",
+                            "info": "a short description of cohort_1 csv_file_2"
+                        }
                     }
-                },
-                "source_2": { 
-                    "file_1": {
-                        "include": True,
-                        "path": "cohort_2 csv_file_1 full path here",
-                        "info": "a short description of cohort_1 csv_file_1"
-                    },
-                    "file_2": {
-                        "include": False,
-                        "path": "cohort_2 csv_file_2 full path here",
-                        "info": "a short description of cohort_1 csv_file_2"
-                    }
-                }
-
 
 
 
 * **Variable dictionary**
-    * **`"__uid", "__time", "__anchor"`**
+    * **`"__uid", "__time", "__anchor"`** (primary keys)
         * `"src_names"`: list of column names of a same variable from one or multiple source files
         * `"label"`: readable label for a variable 
         * `"unique_per_sbj"`: whether or not a variable value should be unique per study subject
         * `"unit"`: the unit of a variable if any
         * `"factor" / "numeric"`: variable type of "__anchor", "__anchor" must be a prespecified variable with time index associated. 
 
-                "__uid": {
-                    "src_names": ["id", "subjectnbr", "ID"],
-                    "label": "unique study subject id",
-                    "unique_per_sbj": True
-                },
-                "__time": {
-                    "src_names": ["hoursincebirth"],
-                    "label": "time since birth",
-                    "unique_per_sbj": False,
-                    "unit": "hour"
-                },
-                "__anchor": {
-                    "src_names": ["y"],
-                    "label": "anchor of an episode",
-                    "unique_per_sbj": False,
-                    "factor": {
+                  "__uid": {
+                      "src_names": ["id","ID","subject_id","subject_id"],
+                      "label": "unique subject id for current study",
+                      "unique_per_sbj": true
+                  },
+                  "__time": {
+                      "src_names": ["tsa","tsa","timeMinutes","timeMinutes"],
+                      "label": "time since admission",
+                      "unit": "minute"
+                  },
+                  "__anchor": {
+                      "src_names": ["True_positive","True positive"],
+                      "label": "anchor for an episode",
+                      "unique_per_sbj": false,
+                      "factor": {
                         "levels": {
-                            "__1": ["1", "1.0"],
-                            "__2": ["2", "2.0"],
-                            "__3": ["3", "3.0"]
+                          "__neg_nbc": ["0","0.0","nan"],
+                          "__pos": ["1","1.0"]
+                        },
+                        "impute_per_sbj": {
+                          "nan_level": "__neg_nbc"
                         }
-                    }
-                },
+                      }
+                   }        
+
 
     * **`"unique_variable_name"`**
         * `"input" / "output"`: indicators if this is an input variable or output variable
@@ -118,6 +119,7 @@ Dictionaries are key driving roles in data querying and engineering processing, 
                     "label": "log of respiratory event burden index",
                     "unique_per_sbj": False,
                     "numeric": {
+                        "scaler": "none",
                         "unit": None,
                         "cutoff": {
                             "quantile_min": 0.0005,
@@ -141,20 +143,24 @@ Dictionaries are key driving roles in data querying and engineering processing, 
                             "pos": ["Positive", "1", "positive"],
                             "neg": ["Negative", "0", "negative"]
                         }
+                    },
+                    "impute_per_sbj": {
+                        "nan_level": "unknown"
                     }
                 },
                 "age": {
                     "input": True,  # set input to True if this variable is an input
-                    "src_names": ["Age"],
+                    "src_names": ["Age", "age"],
                     "label": "patient age at admission",
                     "unique_per_sbj": True,
                     "numeric": {
+                        "scaler": "none",
                         "unit": "year",
                         "cutoff": {  # cohort
                             "quantile_min": 0.0005,
                             "quantile_max": 0.9995,
                             "value_min": 0,
-                            "value_max": 120,
+                            "value_max": 90,
                         },
                         "impute_per_sbj": {
                             "forward": 0,
@@ -191,5 +197,8 @@ Dictionaries are key driving roles in data querying and engineering processing, 
                             "Male": ["male", "Male", "0","m"],
                             "Female": ["female", "Female", "1","f"]
                         }
+                    },
+                    "impute_per_sbj": {
+                        "nan_level": "unknown"
                     }
                 }
