@@ -1,6 +1,6 @@
 ## Case 1 
 
-[Forecast numeric output 1 time step in the future](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case1.ipynb)
+[Forecast numeric output 1 time step in the future](https://github.com/JiaxingQiu/FAIRStream/blob/main/FAIRStream/tutorial_case1.ipynb)
 
 In this case study, we deal with **hourly prediction**. We will use 3 types of deep learning models to forecast next hour's periodic breathing burden index of preterm NICU patients, using vital signs hourly statistics
 
@@ -25,7 +25,7 @@ forecast numeric output >1 time steps in the future
 
 ## Case 3
 
-[Forecast categorical output (2 levels)](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case3.ipynb)
+[Forecast categorical output (2 levels)](https://github.com/JiaxingQiu/FAIRStream/blob/main/FAIRStream/tutorial_case3.ipynb)
 
 In this case study, we deal with **hourly prediction**. We will use 3 types of deep learning models to forecast next hour's periodic breathing burden index of preterm NICU patients, using vital signs hourly statistics 
 
@@ -44,7 +44,7 @@ Classification strategy
 
 ## Case 4
 
-[Forecast categorical output (>= 2 levels)](https://github.com/UVA-CAMA/FAIRStream/blob/main/resources/tutorial_case4.ipynb)
+[Forecast categorical output (>= 2 levels)](https://github.com/JiaxingQiu/FAIRStream/blob/main/FAIRStream/tutorial_case4.ipynb)
 
 In this case study, we deal with **every 15 minutes prediction**. We will use 3 types of deep learning models to forecast an ICU adult patient's blood culture test results.
 Input
@@ -58,3 +58,14 @@ Output
 Classification strategy
 > * summarize/use a certain length of per-minute inputs to every 15 minutes record since admission
 > * train, test datasets split by subject
+
+## Case 5
+
+[Interpretable Deep Learning] 
+
+> In this case study, we are exploring deep learning interpretability on BSI prognosis, before, during and after training a CNN model on multi-variate time series medical record.
+ 
+> we use hourly aggregated physiological data and lab results from 10,000 ICU patients. 1824 positive events and 31496 control group events are generated from the population. 
+
+> we use 25 features selected by domain knowledge, 96 hours prior to the blood culture acquisition to classify positive test results from the control group -- negative test results and 4 days of randomly sliced baseline patient data.  
+
