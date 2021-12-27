@@ -61,7 +61,7 @@ Classification strategy
 
 ## Case 5
 
-[Interpretable Deep Learning] 
+[Interpretable Deep Learning](https://github.com/JiaxingQiu/FAIRStream/blob/main/FAIRStream/tutorial_case5.ipynb)
 
 > In this case study, we are exploring deep learning interpretability on BSI prognosis, before, during and after training a CNN model on multi-variate time series medical record.
  
