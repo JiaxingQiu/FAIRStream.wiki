@@ -4,12 +4,18 @@ Tab by tab from the excel file (OMOP request labs_and_vitals_bsi_and_entropy.xls
 
 * Labs 
 > 2022_02Feb23_UVAEMR438_Labs.txt (Labs_headers.xlsx) <br>
->> `Mrn`: <br>
->> ``: <br>
->> ``: <br>
->> ``: <br>
->> ``: <br>
->> ``: <br>
+>> `Mrn`: admission id <br>
+>> `Icu_Stay_ID`: icu id <br>
+>> `ICU_Start_Instant`: admission date time <br>
+>> `ICU_End_Instant`: discharge date time <br>
+>> `OrderInstant`: lab ordered date time <br>
+>> `CollectionInstant`: lab collected date time <br>
+>> `ResultInstant`: lab result report date time <br>
+>> `Test_Name`: name / type of the blood test <br>
+>> `Component_Name`: lab variable name <br>
+>> `Lab_Value`: lab variable value <br>
+>> `Unit`: lab variable unit <br>
+
 
 
 * Vitals 
