@@ -1,4 +1,4 @@
-## **Instructions for using FAIRStream with Google Colab (recommended if you don’t have GPU on your local machine)**
+## **Instructions for using FAIRStream with Google Colab**
 * Create a folder in your Google Drive folder for BSI. Download the FAIRStream code from Github (click the green code button and then download zip) and then upload it to your Google Drive BSI folder. Make sure that the folder is named FAIRStream. 
 * Download the csv pool from the shared Google Drive folder and upload it to your BSI Google Drive folder. 
 * Within the FAIRStream subfolder of your FAIRStream Google Drive folder, create a Jupyter notebook with Google Colab. 
@@ -9,14 +9,14 @@
 * Set your csv pool path to the filename of the unzipped csv pool. 
 
 
-## **Steps to run FAIRStream on UVA Computer Science Portal [for UVA students only]**
+## **Steps to run FAIRStream on UVA Computer Science Portal [UVA students only]**
 ### **Initial Setup**
 Download the Repository:
 * SSH into [mpp8gzx]@portal.cs.virgina.edu
 * cd to wherever you would like to place the project
 * Run: git clone git@github.com:UVA-CAMA/FAIRStream.git
 
-**### Set up Anaconda: (DON’T DO THIS, DO ALTERNATIVE BELOW)**
+### **Set up Anaconda: (DON’T DO THIS, DO ALTERNATIVE BELOW)**
 * Run: module load anaconda3
 * Upload tfbsi.yaml to your portal.cs.virgina.edu 
 * (this YAML file can be found in the same GDrive folder as these instructions)
@@ -26,7 +26,7 @@ Download the Repository:
 * Run: 
 * python -m ipykernel install --user --name tfbsi --display-name "Python 3.7.10 (tfbsi)"
 
-**### (Alternative) Set up venv:**
+### **(Alternative) Set up venv:**
 Run: module load python3
 Upload requirements.txt to your cs portal
 This file can be found in the BSI-Research drive under Zack’s folder
@@ -38,7 +38,7 @@ In the same folder as requirements.txt, run
 python3 -m pip install -r requirements.txt
 python -m ipykernel install --user --name tfbsi --display-name "Python 3 (tfbsi_venv)"
 
-**### Upload CSV Pool:**
+### **Upload CSV Pool:**
 * Navigate to the same folder where you placed FAIRStream 
 * Ex: If you have ~/bsi/FAIRStream/FAIRStream you should navigate to ~/bsi
 * Upload CSV Pool to this folder
@@ -46,8 +46,7 @@ python -m ipykernel install --user --name tfbsi --display-name "Python 3 (tfbsi_
 * Run: unzip csv_pool.zip
 * This will also take a while
 
-
-Usage
+### **Usage**
 * Setup for usage (do this every time you use FAIRStream):
 * cd to the same folder that contains csv_pool/ and FAIRStream/
 * Activate necessary modules: module load anaconda3 cudnn cuda-toolkit
