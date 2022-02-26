@@ -4,6 +4,13 @@ Tab by tab from the excel file (OMOP request labs_and_vitals_bsi_and_entropy.xls
 
 * Labs 
 > 2022_02Feb23_UVAEMR438_Labs.txt (Labs_headers.xlsx) <br>
+>> `Mrn`: <br>
+>> ``: <br>
+>> ``: <br>
+>> ``: <br>
+>> ``: <br>
+>> ``: <br>
+
 
 * Vitals 
 > 2022_02Feb23_UVAEMR438_vitals.txt (Vitals_headers.xlsx) <br>
@@ -58,6 +65,7 @@ Tab by tab from the excel file (OMOP request labs_and_vitals_bsi_and_entropy.xls
 >> `Age_At_Entry_Into_ICU`: age at admission <br>
 >> `ICU_Start_Instant`: admission date time <br>
 >> `ICU_End_Instant`: discharge date time <br>
+
 > 2022_02Feb23_UVAEMR438_Closest wt_ht before ICU stay.xlsx <br>
 >> `Mrn`: admission ID <br>
 >> `Icu_Stay_ID`: ICU ID <br>
