@@ -1,8 +1,8 @@
 ## **Steps to run FAIRStream on Google Colab**
-* Create a folder in your Google Drive folder for BSI. Download the FAIRStream code from Github (click the green code button and then download zip) and then upload it to your Google Drive BSI folder. Make sure that the folder is named FAIRStream. 
-* Download the csv pool from the shared Google Drive folder and upload it to your BSI Google Drive folder. 
+* Create a folder in your Google Drive folder for your project. Download the FAIRStream code from Github (click the green code button and then download zip) and then upload it to your Google Drive project folder. Make sure that the FAIRStream folder you uploaded is named FAIRStream (not FAIRStream main). 
+* Download the csv pool from the shared Google Drive folder and upload it to your Google Drive project folder. 
 * Within the FAIRStream subfolder of your FAIRStream Google Drive folder, create a Jupyter notebook with Google Colab. 
-* In the first line of your Jupyter notebook, cd to where your file is located (%cd /content/drive/MyDrive/BSI/FAIRStream/FAIRStream). If you haven’t previously mounted your Google Drive to Google Colab, you may need to do this before this step. 
+* In the first line of your Jupyter notebook, cd to where your file is located (example: %cd /content/drive/MyDrive/BSI/FAIRStream/FAIRStream). If you haven’t previously mounted your Google Drive to Google Colab, you may need to do this before this step. 
 * Import FAIRStream (and any other necessary modules). 
 * Set your working directory to the location of the JSON files you are using (ex: "/content/drive/MyDrive/BSI/FAIRStream/FAIRStream/projects/case5")
 * Unzip the csv pool. 
@@ -54,4 +54,23 @@ python -m ipykernel install --user --name tfbsi --display-name "Python 3 (tfbsi_
 * From this point, you can create a new project in the projects folder and begin using FAIRStream
 * In order to import FAIRStream correctly, you may have to create your .py/.ipynb in the FAIRStream/FAIRStream/ folder, alongside with the existing tutorial projects
 
-## **Steps to Run FAIRStream on Local Machine (Jupyter Notebook)**
+## **Steps to Run FAIRStream on Local Machine [Jupyter Notebook]**
+### **Initial Setup**
+* Download FAIRStream from Github (https://github.com/JiaxingQiu/FAIRStream). 
+* Use the terminal to set up a virtual environment:
+python3 -m pip install --user -U -virtualenv
+cd $[file_path] (where you want the virtual environment to exist)
+python3 -m virtualenv my_env
+* On your local machine, put the downloaded FAIRStream folder into the environment you created. 
+* Download the csv pool and put it into the environment you created. 
+
+### **Usage**
+* Activate the virtual environment with:
+cd $[file_path]
+source my_env/bin/activate
+* Open jupyter notebook
+jupyter notebook
+* From the jupyter notebook homepage, click into your virtual environment folder. 
+* Click into the FAIRStream subfolder and then into the second FAIRStream subfolder. 
+* Create a new jupyter notebook. Import FAIRStream and any other required modules. 
+
