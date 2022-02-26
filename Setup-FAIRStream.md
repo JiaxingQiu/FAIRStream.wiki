@@ -1,4 +1,4 @@
-## **Steps to run FAIRStream on Google Colab**
+## ** (1) Steps to run FAIRStream on Google Colab**
 * Create a folder in your Google Drive folder for BSI. Download the FAIRStream code from Github (click the green code button and then download zip) and then upload it to your Google Drive BSI folder. Make sure that the folder is named FAIRStream. 
 * Download the csv pool from the shared Google Drive folder and upload it to your BSI Google Drive folder. 
 * Within the FAIRStream subfolder of your FAIRStream Google Drive folder, create a Jupyter notebook with Google Colab. 
@@ -9,7 +9,7 @@
 * Set your csv pool path to the filename of the unzipped csv pool. 
 
 
-## **Steps to run FAIRStream on UVA Computer Science Portal [UVA students only]**
+## ** (2) Steps to run FAIRStream on UVA Computer Science Portal [UVA students only]**
 ### **Initial Setup**
 Download the Repository:
 * SSH into [mpp8gzx]@portal.cs.virgina.edu
@@ -54,4 +54,4 @@ python -m ipykernel install --user --name tfbsi --display-name "Python 3 (tfbsi_
 * From this point, you can create a new project in the projects folder and begin using FAIRStream
 * In order to import FAIRStream correctly, you may have to create your .py/.ipynb in the FAIRStream/FAIRStream/ folder, alongside with the existing tutorial projects
 
-## **Steps to Run FAIRStream on Local Machine (Jupyter Notebook)**
+## ** (3) Steps to Run FAIRStream on Local Machine (Jupyter Notebook)**
