@@ -63,14 +63,18 @@ cd $[file_path] (where you want the virtual environment to exist)
 python3 -m virtualenv my_env
 * On your local machine, put the downloaded FAIRStream folder into the environment you created. 
 * Download the csv pool and put it into the environment you created. 
+* Download the appropriate metadata (JSON files) and put them in the environment you created. 
 
 ### **Usage**
 * Activate the virtual environment with:
 cd $[file_path]
 source my_env/bin/activate
-* Open jupyter notebook
+* Open jupyter notebook with:
 jupyter notebook
 * From the jupyter notebook homepage, click into your virtual environment folder. 
 * Click into the FAIRStream subfolder and then into the second FAIRStream subfolder. 
 * Create a new jupyter notebook. Import FAIRStream and any other required modules. 
+* In the Jupyter notebook, specify the csv path: csv_pool_path = '/Users/louisa/ML_PATH/my_env/csv_pool'
+* In the Jupyter notebook, set the working directory to the location of the metadata: work_dir = '/Users/louisa/ML_PATH/my_env/FAIRStream/FAIRStream/case_txp'
+
 
