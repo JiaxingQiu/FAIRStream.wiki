@@ -1,4 +1,7 @@
-## Case 1 
+## Case 1
+[How to use FAIRStream]
+
+## Case 2 
 
 [Forecast numeric output 1 time step in the future](https://github.com/JiaxingQiu/FAIRStream/blob/main/FAIRStream/tutorial_case1.ipynb)
 
@@ -19,8 +22,6 @@ Regression strategy
 
 
 
-## Case 2
-forecast numeric output >1 time steps in the future
 
 
 ## Case 3
